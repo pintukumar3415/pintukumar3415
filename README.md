@@ -1,12 +1,22 @@
 # Hi, I'm Pintu Kumar
 
-**MCA at NIT Karnataka, Surathkal | Full-stack & Generative AI Developer**
+**MCA @ NIT Karnataka (NITK) | Software Engineering • Full-Stack Development • Generative AI**
 
 **NIMCET 2024 — All India Rank 143**
 
 I am interested in developing practical software solutions using full-stack technologies, backend engineering, and AI-powered systems.
 
-> Open to Software Engineering, Full-stack Development, and AI Engineering opportunities.
+> **Open to entry-level SDE, Full-Stack, Backend and AI Engineering roles in India.**
+
+[LinkedIn](https://www.linkedin.com/in/pintukumar3415/) · [Live project](https://societyempowerment.vercel.app/)
+
+## Industry experience
+
+**Web Development Intern — MMD Shopping Pvt. Ltd. (BHU-AIC)**
+
+- Worked on responsive vendor, administrator and customer-facing modules for [mymommad.com](https://mymommad.com/).
+- Contributed to REST API performance through Redis caching, database indexing and pagination.
+- Investigated duplicate API calls and N+1 queries, and used JMeter for load testing.
 
 ## Featured projects
 
@@ -25,10 +35,11 @@ Sabha.ai and Campus Trading are forked repositories; their original repository a
 | --- | --- |
 | Programming | Java, C++, Python, JavaScript, TypeScript, SQL |
 | Frontend | React.js, Next.js, HTML, CSS |
-| Backend | Node.js, Express.js, REST APIs |
-| Databases | MongoDB, SQL |
+| Backend | Node.js, Express.js, REST APIs, Redis caching |
+| Databases | MongoDB, MySQL, PostgreSQL, SQL |
 | AI & ML | Generative AI, Agentic AI, Multi-Agent Systems, RAG |
-| Tools & deployment | Git, GitHub, GitHub Actions, Vercel |
+| Tools & deployment | Git, GitHub, GitHub Actions, Vercel, JMeter |
+| CS fundamentals | Data Structures & Algorithms, OOP, DBMS |
 
 ## Education
 
@@ -37,4 +48,4 @@ Sabha.ai and Campus Trading are forked repositories; their original repository a
 
 ## Let's connect
 
-Open to discussing software engineering opportunities and collaborating on practical web and AI projects.
+Recruiters and engineering teams: [connect with me on LinkedIn](https://www.linkedin.com/in/pintukumar3415/) to discuss entry-level opportunities, my technical work and potential collaboration.
